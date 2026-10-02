@@ -44,17 +44,37 @@ function Home() {
         {/*content*/}
       
         <div className='relative z-20 w-full h-full text-white'>
-          <nav className='shadow-md fixed top-4 left-4 right-4 md:top-8 md:left-8 md:right-auto bg-white/90 backdrop-blur-sm rounded-lg px-4 py-2'>
-          <div className='flex flex-wrap gap-6 md:gap-8 lg:gap-12 justify-center md:justify-start'>
-            
-              <Link to='./' className='text-[#8B6B2E] text-base md:text-xl hover:underline'>Home </Link>
-              <a href='#about' className='text-[#8B6B2E] text-base md:text-xl hover:underline'>About</a>
-              <a href='#contact' className='text-[#8B6B2E] text-base md:text-xl hover:underline'>Contact</a>
-              <a href='#menu' className='text-white bg-[#8B6B2E] px-3 py-1 rounded text-base md:text-xl hover:bg-[#6d5424]'>Menu</a>
-              
-            
-          </div>
-        </nav>
+          <div className="relative z-20 w-full text-white">
+  <nav className="fixed top-4 left-4 right-4 md:top-8 md:left-8 md:right-auto bg-white/95 backdrop-blur-md rounded-xl px-6 py-3 shadow-lg border border-stone-200/50">
+    
+    <div className="flex flex-wrap items-center justify-center md:justify-start gap-8 md:gap-10 lg:gap-14">
+
+      <a 
+        href="#about" 
+        className="relative py-1 text-[#8B6B2E] hover:text-[#6d5424] text-base md:text-lg font-medium tracking-wide transition-colors duration-200 group"
+      >
+        About
+        <span className="absolute bottom-0 left-0 w-0 h-[2px] bg-[#8B6B2E] transition-all duration-300 ease-out group-hover:w-full" />
+      </a>
+
+      <a 
+        href="#contact" 
+        className="relative py-1 text-[#8B6B2E] hover:text-[#6d5424] text-base md:text-lg font-medium tracking-wide transition-colors duration-200 group"
+      >
+        Contact
+        <span className="absolute bottom-0 left-0 w-0 h-[2px] bg-[#8B6B2E] transition-all duration-300 ease-out group-hover:w-full" />
+      </a>
+
+      <a 
+        href="#menu" 
+        className="text-white bg-[#8B6B2E] hover:bg-[#6d5424] px-5 py-2 rounded-lg text-base md:text-lg font-semibold shadow-md hover:shadow-lg transition-all duration-200 active:scale-95"
+      >
+        Menu
+      </a>
+
+    </div>
+  </nav>
+</div>
 
         {/* Hero Content */}
         <div className='flex flex-col items-center md:items-end justify-center h-full px-4 md:px-8 md:pr-16 lg:pr-24 text-center md:text-right pt-20 md:pt-0'>
